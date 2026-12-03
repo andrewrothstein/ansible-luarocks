@@ -6,9 +6,19 @@
 - name: Installing andrewrothstein.unarchivedeps
   ansible.builtin.include_role:
     name: andrewrothstein.unarchivedeps
+- name: Installing GNU wget (luarocks passes options busybox wget lacks)
+  become: true
+  become_user: root
+  when: ansible_os_family == 'Alpine'
+  ansible.builtin.package:
+    name: wget
+    state: present
 - name: Installing andrewrothstein.luajit
   ansible.builtin.include_role:
     name: andrewrothstein.luajit
+  vars:
+    # upstream LuaJIT dropped the v2.1.ROLLING tag that andrewrothstein.luajit v2.0.1 checks out
+    luajit_branch: v{{ luajit_ver }}
 - name: Look for {{ luarocks_target_exe }}...
   become: true
   ansible.builtin.stat:
