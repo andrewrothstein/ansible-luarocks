@@ -1,7 +1,7 @@
 ---
 luarocks_mirror: http://luarocks.github.io/luarocks/releases
 
-luarocks_ver: 3.11.1
+luarocks_ver: 3.13.0
 
 luarocks_lua_ver: '2.1'
 luarocks_lua_suffix: jit
@@ -33,3 +33,11 @@ luarocks_checksums:
   '3.11.0': sha256:25f56b3c7272fb35b869049371d649a1bbe668a56d24df0a66e3712e35dd44a6
   # http://luarocks.org/releases/luarocks-3.11.1.tar.gz
   '3.11.1': sha256:c3fb3d960dffb2b2fe9de7e3cb004dc4d0b34bb3d342578af84f84325c669102
+  # https://luarocks.org/releases/luarocks-3.12.0.tar.gz
+  '3.12.0': sha256:3d4c8acddf9b975e77da68cbf748d5baf483d0b6e9d703a844882db25dd61cdf
+  # https://luarocks.org/releases/luarocks-3.12.1.tar.gz
+  '3.12.1': sha256:f56b85a2a7a481f0321845807b79a05237860b04e4a9d186da632770029b3290
+  # https://luarocks.org/releases/luarocks-3.12.2.tar.gz
+  '3.12.2': sha256:b0e0c85205841ddd7be485f53d6125766d18a81d226588d2366931e9a1484492
+  # https://luarocks.org/releases/luarocks-3.13.0.tar.gz
+  '3.13.0': sha256:245bf6ec560c042cb8948e3d661189292587c5949104677f1eecddc54dbe7e37
