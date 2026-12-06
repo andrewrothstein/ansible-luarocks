@@ -16,9 +16,6 @@
 - name: Installing andrewrothstein.luajit
   ansible.builtin.include_role:
     name: andrewrothstein.luajit
-  vars:
-    # upstream LuaJIT dropped the v2.1.ROLLING tag that andrewrothstein.luajit v2.0.1 checks out
-    luajit_branch: v{{ luajit_ver }}
 - name: Look for {{ luarocks_target_exe }}...
   become: true
   ansible.builtin.stat:
