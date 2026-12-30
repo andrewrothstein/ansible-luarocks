@@ -1,7 +1,17 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# v1.2.0
 - name: andrewrothstein.curl
-  version: v1.1.2
+  src: https://github.com/andrewrothstein/ansible-curl.git
+  scm: git
+  version: 35207bf137a184c293d5416d1b655d6dcb865abe
+# 3.2.0
 - name: andrewrothstein.unarchivedeps
-  version: 3.0.3
+  src: https://github.com/andrewrothstein/ansible-unarchivedeps.git
+  scm: git
+  version: 38cb51481ddd9e2b35c626f1cf55b032e8ac995e
+# v2.0.3
 - name: andrewrothstein.luajit
-  version: v2.0.2
+  src: https://github.com/andrewrothstein/ansible-luajit.git
+  scm: git
+  version: 16728f679539054e434500a423480f7178b47211
